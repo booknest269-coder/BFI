@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Confirmed — BookNest</title>
+  <meta name="description" content="Your booking has been confirmed. View your reservation details and receipt.">
+  <link rel="canonical" href="https://booknest.com/confirmation">
+  <meta property="og:title" content="Booking Confirmed — BookNest">
+  <meta property="og:description" content="Your hotel booking has been confirmed. View your reservation details and receipt.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://booknest.com/confirmation">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232563eb' d='M16 2C7.7 2 2 7.7 2 16s5.7 14 14 14 14-5.7 14-14S24.3 2 16 2zm0 26c-6.6 0-12-5.4-12-12S9.4 2 16 2s12 5.4 12 12-5.4 12-12 12z'/%3E%3Cpath fill='%23fff' d='M10 12h4v4h-4zM14 16h2v4h-2zM12 18h2v2h-2zM10 18h2v2h-2z'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Booking Confirmation",
+    "url": "https://booknest.com/confirmation",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "BookNest",
+      "url": "https://booknest.com/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="BookNest home">
+        Book<span>Nest</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="bookings.html">My bookings</a>
+        <a href="login.html">Sign in</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Open main menu">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel__close">
+      <strong>Menu</strong>
+      <button id="nav-close" class="btn btn--ghost" aria-label="Close menu">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="search.html">Search hotels</a></li>
+      <li><a href="bookings.html">My bookings</a></li>
+      <li><a href="login.html">Sign in</a></li>
+    </ul>
+  </nav>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <main id="main-content">
+    <section class="section--lg" aria-labelledby="confirmation-heading">
+      <div class="container">
+        <div class="max-w-md mx-auto">
+          <div class="text-center mb-8">
+            <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-4">
+              <span class="text-2xl">✓</span>
+            </div>
+            <h1 id="confirmation-heading">Booking confirmed!</h1>
+            <p class="text-muted text-sm mt-2">Your reservation is secure. A confirmation has been sent to your email.</p>
+          </div>
+
+          <!-- Booking confirmation card -->
+          <div class="card p-6 space-y-6 mb-8">
+            <h2 class="text-sm font-semibold text-primary uppercase tracking-wider mb-2">Your reservation</h2>
+
+            <div class="flex justify-between items-start border-b border-gray-100 pb-4 mb-4">
+              <div class="flex-1">
+                <div class="font-semibold text-primary" id="conf-hotel">Grand Plaza Hotel</div>
+                <div class="text-sm text-muted">123 Luxury Avenue, New York, NY 10001</div>
+              </div>
+              <div class="text-right">
+                <div class="font-bold text-lg" id="conf-reference">#BK-2026-0842</div>
+                <div class="text-xs text-muted">Confirmation number</div>
+              </div>
+            </div>
+
+            <div class="grid grid--2 gap-4 text-sm">
+              <div class="bg-gray-50 p-3 rounded-lg">
+                <div class="text-xs text-muted uppercase tracking-wider">Check-in</div>
+                <div class="font-medium" id="conf-checkin">Sep 15, 2026 · 3:00 PM</div>
+              </div>
+              <div class="bg-gray-50 p-3 rounded-lg">
+                <div class="text-xs text-muted uppercase tracking-wider">Check-out</div>
+                <div class="font-medium" id="conf-checkout">Sep 17, 2026 · 11:00 AM</div>
+              </div>
+              <div class="bg-gray-50 p-3 rounded-lg">
+                <div class="text-xs text-muted uppercase tracking-wider">Guests</div>
+                <div class="font-medium" id="conf-guests">2 guests</div>
+              </div>
+              <div class="bg-gray-50 p-3 rounded-lg">
+                <div class="text-xs text-muted uppercase tracking-wider">Rooms</div>
+                <div class="font-medium" id="conf-rooms">1 room</div>
+              </div>
+            </div>
+
+            <div class="border-t border-gray-100 pt-4 mb-4">
+              <div class="font-semibold" id="conf-room-type">Deluxe King Room</div>
+              <div class="text-sm text-muted mt-1" id="conf-room-desc">King bed · City view · Free Wi‑Fi</div>
+            </div>
+
+            <div class="price-breakdown">
+              <div class="price-breakdown__row">
+                <span>Room rate × 2 nights</span>
+                <span id="conf-room-total">$498</span>
+              </div>
+              <div class="price-breakdown__row">
+                <span>Taxes &amp; fees</span>
+                <span id="conf-tax">$72</span>
+              </div>
+              <div class="price-breakdown__row">
+                <span>Service fee</span>
+                <span id="conf-fee">$15</span>
+              </div>
+              <div class="price-breakdown__row total">
+                <span>Grand total</span>
+                <span id="conf-total">$585</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <button id="conf-view-invoice" class="btn btn--outline btn--flex">Download invoice</button>
+            <button id="conf-view-booking" class="btn btn--primary btn--flex">View in My Bookings</button>
+          </div>
+
+          <div class="mt-8 text-center">
+            <a href="search.html" class="text-sm text-accent">Book another stay &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand">Book<span>Nest</span></span>
+          <p class="text-sm text-secondary mt-4">Secure hotel booking for real trips.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search hotels</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Account</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="bookings.html">My bookings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms of service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-service.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

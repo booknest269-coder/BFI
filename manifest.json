@@ -1,0 +1,22 @@
+{
+  "name": "BookNest — Hotel Booking",
+  "short_name": "BookNest",
+  "description": "Find and book the perfect hotel stay. Search by location, dates, and guests with secure payments and instant confirmation.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232563eb' d='M16 2C7.7 2 2 7.7 2 16s5.7 14 14 14 14-5.7 14-14S24.3 2 16 2zm0 26c-6.6 0-12-5.4-12-12S9.4 2 16 2s12 5.4 12 12-5.4 12-12 12z'/%3E%3Cpath fill='%23fff' d='M10 12h4v4h-4zM14 16h2v4h-2zM12 18h2v2h-2zM10 18h2v2h-2z'/%3E%3C/svg%3E",
+      "sizes": "32x32",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

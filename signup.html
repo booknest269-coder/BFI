@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account — BookNest</title>
+  <meta name="description" content="Create a BookNest account to book hotels, manage your reservations, and save your favorite properties.">
+  <link rel="canonical" href="https://booknest.com/signup">
+  <meta property="og:title" content="Create account — BookNest">
+  <meta property="og:description" content="Join BookNest to book hotels, manage reservations, and save favorite properties.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://booknest.com/signup">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232563eb' d='M16 2C7.7 2 2 7.7 2 16s5.7 14 14 14 14-5.7 14-14S24.3 2 16 2zm0 26c-6.6 0-12-5.4-12-12S9.4 2 16 2s12 5.4 12 12-5.4 12-12 12z'/%3E%3Cpath fill='%23fff' d='M10 12h4v4h-4zM14 16h2v4h-2zM12 18h2v2h-2zM10 18h2v2h-2z'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="BookNest home">
+        Book<span>Nest</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="signup.html" aria-current="page">Create account</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Open main menu">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel__close">
+      <strong>Menu</strong>
+      <button id="nav-close" class="btn btn--ghost" aria-label="Close menu">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="search.html">Search hotels</a></li>
+      <li><a href="login.html">Sign in</a></li>
+      <li><a href="signup.html" aria-current="page">Create account</a></li>
+    </ul>
+  </nav>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <main id="main-content">
+    <section class="section" aria-labelledby="signup-heading">
+      <div class="container">
+        <div class="card p-8 max-w-md mx-auto">
+          <h2 id="signup-heading">Create your account</h2>
+          <p class="text-muted text-sm mb-6">Join BookNest to book hotels, manage your reservations, and save your favorite properties.</p>
+          <form id="signup-form" novalidate class="space-y-5">
+            <div class="form-group">
+              <label for="signup-fullname">Full name</label>
+              <input type="text" id="signup-fullname" name="fullName" required placeholder="Jane Doe" minlength="2" autocomplete="name">
+              <div class="error-text" id="signup-fullname-error" aria-live="polite"></div>
+            </div>
+            <div class="form-group input-addon">
+              <label for="signup-email">Email address</label>
+              <span class="addon" aria-hidden="true">@</span>
+              <input type="email" id="signup-email" name="email" required placeholder="you@example.com" autocomplete="email">
+              <div class="error-text" id="signup-email-error" aria-live="polite"></div>
+            </div>
+            <div class="form-group input-addon">
+              <label for="signup-phone">Phone number</label>
+              <span class="addon" aria-hidden="true">📞</span>
+              <input type="tel" id="signup-phone" name="phone" placeholder="+1 (555) 000-0000" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="signup-password">Password</label>
+              <input type="password" id="signup-password" name="password" required placeholder="••••••••" minlength="8" autocomplete="new-password">
+              <div class="text-xs text-muted mt-1">At least 8 characters</div>
+              <div class="error-text" id="signup-password-error" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label for="signup-confirm">Confirm password</label>
+              <input type="password" id="signup-confirm" name="confirmPassword" required placeholder="••••••••" autocomplete="new-password">
+              <div class="error-text" id="signup-confirm-error" aria-live="polite"></div>
+            </div>
+            <div class="form-group">
+              <label class="flex items-center gap-3 cursor-pointer text-sm">
+                <input type="checkbox" name="terms" required>
+                <span>I agree to the <a href="#" class="text-accent">Terms of service</a> and <a href="#" class="text-accent">Privacy policy</a></span>
+              </label>
+            </div>
+            <button type="submit" id="signup-btn" class="btn btn--primary btn--full btn--lg">Create account</button>
+            <div class="text-center text-sm text-muted mt-4">
+              Or continue with<br>
+              <button type="button" class="btn btn--outline btn--sm mt-2">Sign up with Google</button>
+            </div>
+          </form>
+          <p class="text-center text-sm text-muted mt-6">
+            Already have an account? <a href="login.html" class="text-accent font-medium">Sign in</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand">Book<span>Nest</span></span>
+          <p class="text-sm text-secondary mt-4">Secure hotel booking for real trips.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search hotels</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Account</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="signup.html" aria-current="page">Create account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms of service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-service.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

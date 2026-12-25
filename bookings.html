@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings — BookNest</title>
+  <meta name="description" content="View and manage your upcoming and past hotel bookings on BookNest. Cancel or modify reservations within policy.">
+  <link rel="canonical" href="https://booknest.com/bookings">
+  <meta property="og:title" content="My Bookings — BookNest">
+  <meta property="og:description" content="View and manage your upcoming and past hotel bookings.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://booknest.com/bookings">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232563eb' d='M16 2C7.7 2 2 7.7 2 16s5.7 14 14 14 14-5.7 14-14S24.3 2 16 2zm0 26c-6.6 0-12-5.4-12-12S9.4 2 16 2s12 5.4 12 12-5.4 12-12 12z'/%3E%3Cpath fill='%23fff' d='M10 12h4v4h-4zM14 16h2v4h-2zM12 18h2v2h-2zM10 18h2v2h-2z'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="BookNest home">
+        Book<span>Nest</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="bookings.html" aria-current="page">My bookings</a>
+        <a href="login.html">Sign in</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Open main menu">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel__close">
+      <strong>Menu</strong>
+      <button id="nav-close" class="btn btn--ghost" aria-label="Close menu">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="search.html">Search hotels</a></li>
+      <li><a href="bookings.html" aria-current="page">My bookings</a></li>
+      <li><a href="login.html">Sign in</a></li>
+    </ul>
+  </nav>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <main id="main-content">
+    <section class="section" aria-labelledby="bookings-heading">
+      <div class="container">
+        <div class="flex justify-between items-center mb-6">
+          <div>
+            <h1 id="bookings-heading">My bookings</h1>
+            <p class="text-muted text-sm">Manage your upcoming and past reservations.</p>
+          </div>
+          <a href="search.html" class="btn btn--primary btn--sm">Book another stay</a>
+        </div>
+
+        <div class="tabs mb-6" role="tablist" aria-label="Filter bookings">
+          <button class="tab-btn" aria-selected="true" role="tab" data-tab="upcoming">Upcoming</button>
+          <button class="tab-btn" role="tab" data-tab="past">Past</button>
+        </div>
+
+        <!-- Upcoming bookings -->
+        <section id="tab-upcoming" aria-labelledby="upcoming-heading">
+          <h2 id="upcoming-heading" class="sr-only">Upcoming bookings</h2>
+          <div id="upcoming-list" class="space-y-4">
+            <!-- populated by JS -->
+          </div>
+        </section>
+
+        <!-- Past bookings -->
+        <section id="tab-past" class="hidden" aria-labelledby="past-heading">
+          <h2 id="past-heading" class="sr-only">Past bookings</h2>
+          <div id="past-list" class="space-y-4">
+            <!-- populated by JS -->
+          </div>
+        </section>
+
+        <!-- Empty states -->
+        <div id="empty-upcoming" class="empty-state hidden">
+          <div class="empty-state__icon">🛏️</div>
+          <h2>No upcoming bookings</h2>
+          <p>You don't have any upcoming reservations. Start planning your next trip.</p>
+          <a href="search.html" class="btn btn--primary">Search hotels</a>
+        </div>
+        <div id="empty-past" class="empty-state hidden">
+          <div class="empty-state__icon">📋</div>
+          <h2>No past bookings</h2>
+          <p>Your completed stays will appear here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand">Book<span>Nest</span></span>
+          <p class="text-sm text-secondary mt-4">Secure hotel booking for real trips.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search hotels</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Account</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="bookings.html" aria-current="page">My bookings</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms of service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Cancel booking modal -->
+  <div class="modal-backdrop" id="cancel-modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Cancel booking">
+      <div class="modal__header">
+        <h2 class="modal__title">Cancel booking?</h2>
+        <button class="modal__close" id="cancel-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal__body">
+        <p>Are you sure you want to cancel this reservation? This action cannot be undone.</p>
+        <p class="text-sm text-muted mt-2">Refunds are processed within 5–10 business days, depending on your bank.</p>
+      </div>
+      <div class="modal__footer">
+        <button type="button" class="btn btn--ghost" id="cancel-modal-no">No, keep it</button>
+        <button type="button" class="btn btn--danger" id="cancel-modal-yes">Yes, cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-service.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookNest — Find &amp; Book the Perfect Hotel Stay</title>
+  <meta name="description" content="BookNest helps you discover and book hotels worldwide. Search by location, dates, and guests. Secure payments, instant confirmation, and 24/7 support.">
+  <link rel="canonical" href="https://booknest.com/">
+  <meta property="og:title" content="BookNest — Hotel Booking Made Simple">
+  <meta property="og:description" content="Discover and book the perfect hotel stay. Search by location, dates, and guests with secure payments and instant confirmation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://booknest.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232563eb' d='M16 2C7.7 2 2 7.7 2 16s5.7 14 14 14 14-5.7 14-14S24.3 2 16 2zm0 26c-6.6 0-12-5.4-12-12S9.4 2 16 2s12 5.4 12 12-5.4 12-12 12z'/%3E%3Cpath fill='%23fff' d='M10 12h4v4h-4zM14 16h2v4h-2zM12 18h2v2h-2zM10 18h2v2h-2z'/%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "BookNest",
+    "url": "https://booknest.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://booknest.com/search?q={search_string}",
+      "query-input": "required name=search_string"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="BookNest home">
+        Book<span>Nest</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="#cities">Cities</a>
+        <a href="#why-us">Why BookNest</a>
+        <a href="login.html">Sign in</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="search.html" class="btn btn--primary btn--sm">Search hotels</a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Open main menu">
+          <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel__close">
+      <strong>Menu</strong>
+      <button id="nav-close" class="btn btn--ghost" aria-label="Close menu">
+        <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="search.html">Search hotels</a></li>
+      <li><a href="#cities">City guides</a></li>
+      <li><a href="#why-us">Why BookNest</a></li>
+      <li><a href="login.html">Sign in</a></li>
+      <li><a href="bookings.html">My bookings</a></li>
+    </ul>
+  </nav>
+  <div class="nav-backdrop" id="nav-backdrop"></div>
+
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <span class="hero__badge" aria-label="Over 500,000 properties">✦ Over 500,000 properties worldwide</span>
+        <h1 id="hero-heading" class="mb-4">Find your perfect stay,<br>anywhere in the world.</h1>
+        <p class="lead mb-6">From boutique hotels to luxury resorts. Search by destination, dates, and guests. Secure booking with instant confirmation.</p>
+        <div class="hero-actions">
+          <a href="search.html" class="btn btn--primary btn--lg btn--full">Start searching</a>
+          <a href="#cities" class="btn btn--outline btn--lg btn--full">Explore cities</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search bar (prominent, on homepage) -->
+    <section class="section--sm" aria-labelledby="search-heading">
+      <div class="container">
+        <div class="search-card">
+          <h2 id="search-heading" class="sr-only">Search hotels</h2>
+          <form class="search-form" id="home-search" novalidate>
+            <div class="form-group input-addon">
+              <label for="dest-home">Destination</label>
+              <span class="addon" aria-hidden="true">📍</span>
+              <input type="text" id="dest-home" name="destination" placeholder="City, hotel, or landmark" required autocomplete="off">
+            </div>
+            <div class="form-group input-addon">
+              <label for="checkin-home">Check-in</label>
+              <span class="addon" aria-hidden="true">📅</span>
+              <input type="date" id="checkin-home" name="checkin" required>
+            </div>
+            <div class="form-group input-addon">
+              <label for="checkout-home">Check-out</label>
+              <span class="addon" aria-hidden="true">📅</span>
+              <input type="date" id="checkout-home" name="checkout" required>
+            </div>
+            <div class="form-group input-addon">
+              <label for="guests-home">Guests</label>
+              <span class="addon" aria-hidden="true">👥</span>
+              <select id="guests-home" name="guests">
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5+">5+ guests</option>
+              </select>
+            </div>
+            <div class="search-actions">
+              <button type="submit" class="btn btn--primary btn--lg btn--full">Search hotels</button>
+            </div>
+          </form>
+        </div>
+        <p class="text-center text-sm text-muted mt-4">Free cancellation on most properties · No booking fees · Best price guarantee</p>
+      </div>
+    </section>
+
+    <!-- Featured hotels -->
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h2 id="featured-heading">Featured hotels</h2>
+            <p class="text-muted text-sm">Handpicked stays for your next trip</p>
+          </div>
+          <a href="search.html" class="btn btn--ghost btn--sm">View all &rarr;</a>
+        </div>
+        <div class="grid grid--3" id="featured-grid">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- City guides -->
+    <section class="section bg-alt" id="cities" aria-labelledby="cities-heading">
+      <div class="container">
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h2 id="cities-heading">City guides</h2>
+            <p class="text-muted text-sm">Popular destinations</p>
+          </div>
+          <a href="search.html" class="btn btn--ghost btn--sm">Browse all cities &rarr;</a>
+        </div>
+        <div class="grid grid--3" id="cities-grid">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Why BookNest -->
+    <section class="section" id="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <h2 id="why-heading" class="text-center mb-10">Why travelers choose BookNest</h2>
+        <div class="grid grid--4 text-center">
+          <div class="card p-6">
+            <div class="text-3xl mb-4" aria-hidden="true">🔒</div>
+            <h3>Secure payments</h3>
+            <p class="text-sm text-muted">Encrypted checkout with trusted payment partners. Your card details are never stored on our servers.</p>
+          </div>
+          <div class="card p-6">
+            <div class="text-3xl mb-4" aria-hidden="true">⚡</div>
+            <h3>Instant confirmation</h3>
+            <p class="text-sm text-muted">Get your booking confirmed immediately. Receive your receipt by email and in your account.</p>
+          </div>
+          <div class="card p-6">
+            <div class="text-3xl mb-4" aria-hidden="true">🛎️</div>
+            <h3>24/7 support</h3>
+            <p class="text-sm text-muted">Our support team is available around the clock to help with changes, cancellations, and questions.</p>
+          </div>
+          <div class="card p-6">
+            <div class="text-3xl mb-4" aria-hidden="true">🎯</div>
+            <h3>Best price guarantee</h3>
+            <p class="text-sm text-muted">Compare prices across thousands of properties. Transparent pricing with no hidden fees.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="footer-brand">Book<span>Nest</span></span>
+          <p class="text-sm text-secondary mt-4">Helping travelers find and book the perfect stay since day one. Secure, simple, and built for real trips.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="search.html">Search hotels</a></li>
+            <li><a href="#cities">City guides</a></li>
+            <li><a href="#why-us">Why BookNest</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Account</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="bookings.html">My bookings</a></li>
+            <li><a href="#">Help center</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Cookie policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 BookNest. All rights reserved. BookNest is a hotel booking platform.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/supabase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-service.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
